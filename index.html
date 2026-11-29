@@ -1,632 +1,374 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" class="gr__cs_toronto_edu"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<link rel="shortcut icon" href="https://www.cs.toronto.edu/~rjliao/imgs/myIcon.jpg">
-
-<meta name="keywords" content="Yangyang Shu, Shu Yangyang, CS, privileged information, machine learning, UTS, USTC, University of Science and Technology of China, University of Technology, Sydney">
-<meta name="description" content="Yangyang Shu&#39;s home page">
-<link rel="stylesheet" href="./jemdoc.css" type="text/css">
-<title>Yangyang Shu</title>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yangyang Shu</title>
+  <meta name="keywords" content="Yangyang Shu, Shu Yangyang, CS, privileged information, machine learning, UTS, USTC, University of Science and Technology of China, University of Technology, Sydney">
+  <meta name="description" content="Yangyang Shu's home page">
+  <meta property="og:title" content="Yangyang Shu">
+  <meta property="og:description" content="Yangyang Shu's home page">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-gr-c-s-loaded="true">
+<body>
 
-<div id="layout-content" style="margin-top:25px">
+<!-- Icons (Font Awesome Free 6.5.2, CC BY 4.0 — https://fontawesome.com/license/free) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-envelope" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></symbol>
+  <symbol id="i-scholar" viewBox="0 0 640 512"><path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9v28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5V291.9c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+  <symbol id="i-orcid" viewBox="0 0 512 512"><path d="M294.75 188.19h-45.92V342h47.47c67.62 0 83.12-51.34 83.12-76.91 0-41.64-26.54-76.9-84.67-76.9zM256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm-80.79 360.76h-29.84v-207.5h29.84zm-14.92-231.14a19.57 19.57 0 1 1 19.57-19.57 19.64 19.64 0 0 1-19.57 19.57zM300 369h-81V161.26h80.6c76.73 0 110.44 54.83 110.44 103.85C410 318.39 368.38 369 300 369z"/></symbol>
+  <symbol id="i-bars" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></symbol>
+</svg>
 
-<table>
-	<tbody>
-		<tr>
-			<td width="670">
-				<div id="toptitle">
-					<h1>Yangyang Shu &nbsp; <img src="./can_chinese.jpg" height="45px" style="margin-bottom:-10px"></h1><h1>
-				</h1></div>
+<a class="skip-link" href="#about-me">Skip to content</a>
 
-				
-			  <p>
-					<b>Associate Lecturer</b><br>
-					<b>University of New South Wales (UNSW)</b> <br>
-          <br>
-				<p>
- 					 <a href="https://scholar.google.com/citations?user=TpdRFZIAAAAJ&hl=zh-CN">Google Scholar</a> |
-  					<a href="mailto:yangyang.shu@unsw.edu.au">Email</a> |
-  					<a href="https://github.com/GANPerf">GitHub</a> |
-  					<a href="https://orcid.org/0009-0007-9508-3978">ORCID</a>
-</p>
-			</td><td>
-				<img src="./me_pencil.jpg" border="0" width="200"><br>
-			</td>
-		</tr><tr>
-	</tr></tbody>
-</table>
+<!-- ===================== Top navigation ===================== -->
+<header class="masthead">
+  <div class="masthead__inner">
+    <nav class="greedy-nav" aria-label="Main">
+      <ul class="visible-links">
+        <li class="nav-home"><a href="#about-me">Homepage</a></li>
+        <li><a href="#about-me">About Me</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#awards">Honours and Awards</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#supervision">Supervision</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#misc">Miscellany</a></li>
+      </ul>
+      <button class="nav-toggle" type="button" aria-label="More sections" aria-expanded="false">
+        <svg aria-hidden="true"><use href="#i-bars"/></svg><span class="count"></span>
+      </button>
+      <ul class="hidden-links" hidden></ul>
+    </nav>
+  </div>
+</header>
 
-<h2>Biography</h2>
-<p>
-	I am an Associate Lecturer (teaching–research balanced) at the School of Systems and Computing, University of New South Wales (UNSW), Australia. 
-	Previously, I was a Research Fellow at the Australian Institute for Machine Learning (AIML), University of Adelaide, working with A/Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/">Lingqiao Liu</a>. 
-	I received my PhD in the Faculty of Engineering and Information Technology at the University of Technology Sydney (UTS), 
-	and my M.S. in Computer Science from the University of Science and Technology of China (USTC).
+<div class="layout">
 
-
-	
-<h2>🔥 News</h2>
-
-<ul style="line-height: 1.8;">
-
-    <li>
-        <i>2026.11:</i> 🎉 Received the 2026
-        <b>SysCom Award for Teaching Excellence</b>
-        and <b>SysCom Award for Research Publication Quality</b>
-        at UNSW Canberra.
-    </li>
-
-	<li>
-    <i>2026.10:</i> 🎉 Successfully completed the
-    <b>Essentials of Supervision (EoS)</b> program at UNSW,
-    a two-year professional development program in
-    Higher Degree by Research (HDR) supervision.
-</li>
-
-    <li>
-        <i>2026.03:</i> 🎉 Our paper
-        <a href="https://doi.org/10.1109/TIP.2026.3671661"
-           target="_blank">LearnMat</a>
-        is published in <b>IEEE TIP</b>.
-        Topic: Semantic-Aware Self-Supervised Learning.
-    </li>
-
-    <li>
-        <i>2025.11:</i> 🎉 Our paper
-        <a href="https://doi.org/10.1016/j.patcog.2025.111707"
-           target="_blank">CIT</a>
-        is published in <b>Pattern Recognition</b>.
-        Topic: Class-Incremental Semantic Segmentation.
-    </li>
-
-    <li>
-        <i>2025:</i> 🎉 Our paper
-        <a href="https://doi.org/10.1007/978-981-95-4213-0_9"
-           target="_blank">MetaLogic</a>
-        appears at <b>ICFEM 2025</b>.
-        Topic: Robustness Evaluation of Text-to-Image Models.
-    </li>
-
-    <li>
-        <i>2025:</i> 🎉 Our paper
-        <a href="https://doi.org/10.24963/ijcai.2025/601"
-           target="_blank">MSVIT</a>
-        appears at <b>IJCAI 2025</b>.
-        Topic: Efficient Spiking Vision Transformers.
-    </li>
-
-    <li>
-        <i>2025.06:</i> 🎉 Our paper is published in
-        <b>TMLR</b>.
-        Topic: Rationale-Guided Source-Free Domain Adaptation.
-    </li>
-
-    <li>
-        <i>2024.07:</i> Our work
-        <a href="https://arxiv.org/abs/2407.04331"
-           target="_blank">MuseBarControl</a>
-        is released on arXiv.
-        Topic: Controllable Music Generation.
-    </li>
-
-    <li>
-        <i>2024:</i> Our paper appears at
-        <a href="https://doi.org/10.1109/CVPR52733.2024.00366"
-           target="_blank"><b>CVPR 2024</b></a>.
-        Topic: Few-Shot Semantic Segmentation
-        with Pre-trained Vision Transformers.
-    </li>
-
-    <li>
-        <i>2023:</i> Our paper appears at
-        <a href="https://doi.org/10.1109/CVPR52729.2023.01096"
-           target="_blank"><b>CVPR 2023</b></a>.
-        Topic: Rationale-Guided Self-Supervised Learning.
-    </li>
-
-    <li>
-        <i>2022.12:</i> Our paper is published in
-        <a href="https://doi.org/10.1016/j.patcog.2022.108921"
-           target="_blank"><b>Pattern Recognition</b></a>.
-        Topic: Privileged Multi-Task Learning.
-    </li>
-
-    <li>
-        <i>2022:</i> Our paper appears at
-        <a href="https://doi.org/10.1007/978-3-031-19806-9_26"
-           target="_blank"><b>ECCV 2022</b></a>.
-        Topic: Fine-Grained Visual Recognition
-        with Limited Data.
-    </li>
-
-    <li>
-        <i>2021:</i> Our paper is published online in
-        <a href="https://doi.org/10.1109/TMM.2021.3117709"
-           target="_blank"><b>IEEE TMM</b></a>.
-        Topic: Semi-Supervised Adversarial Learning.
-    </li>
-
-    <li>
-        <i>2021:</i> Our paper is published online in
-        <a href="https://doi.org/10.1109/TMM.2021.3060955"
-           target="_blank"><b>IEEE TMM</b></a>.
-        Topic: Variational Privileged Information.
-    </li>
-
-    <li>
-        <i>2020.10:</i> Our paper
-        <a href="https://doi.org/10.1145/3382494.3410677"
-           target="_blank">Perf-AL</a>
-        appears at <b>ESEM 2020</b>.
-        Topic: AI-Based Software Performance Prediction.
-    </li>
-
-    <li>
-        <i>2020.09:</i> Our paper is published in
-        <a href="https://doi.org/10.1016/j.neucom.2020.04.142"
-           target="_blank"><b>Neurocomputing</b></a>.
-        Topic: Learning with Privileged Information.
-    </li>
-
-</ul>
-
-
-	
-<h2>Honours and Awards</h2>
-
-<div style="margin-bottom: 20px;">
-
-    <p style="margin-bottom: 5px;">
-        🏆 <b style="color: #527bbd;">
-            2026 — SysCom Award for Teaching Excellence
-        </b>
-    </p>
-
-    <div style="margin-left: 25px;">
-
-        <p style="margin: 5px 0;">
-            <i>School of Systems and Computing,
-            UNSW Canberra, Australia</i>
+  <!-- ===================== Left profile ===================== -->
+  <aside class="sidebar">
+    <div class="profile">
+      <div class="profile__avatar">
+        <img src="assets/img/avatar.jpg" alt="Yangyang Shu" width="400" height="400">
+      </div>
+      <div class="profile__content">
+        <h3 class="profile__name">Yangyang Shu</h3>
+        <img class="profile__cn" src="can_chinese.jpg" alt="Yangyang Shu in Chinese" width="279" height="118">
+        <p class="profile__bio">
+          <strong>Associate Lecturer</strong>
+          University of New South Wales (UNSW)
         </p>
-
-        <p style="margin: 5px 0;">
-            Awarded for achieving a myExperience
-            broad agreement score above <b>90%</b>
-            for Introduction to Programming
-            (ZEIT1102) in Semester 1, 2026.
-        </p>
-
-        <p style="margin: 5px 0;">
-            <i>Awarded on 20 November 2026.</i>
-            &nbsp;
-            <a href="file/Teaching_Excellence_2026.pdf"
-               target="_blank"
-               rel="noopener noreferrer">
-                [Certificate]
-            </a>
-        </p>
-
+      </div>
+      <ul class="profile__links">
+        <li><a href="https://scholar.google.com/citations?user=TpdRFZIAAAAJ&amp;hl=zh-CN"><svg class="icon icon--scholar" aria-hidden="true"><use href="#i-scholar"/></svg><span class="label">Google Scholar</span></a></li>
+        <li><a href="mailto:yangyang.shu@unsw.edu.au"><svg class="icon" aria-hidden="true"><use href="#i-envelope"/></svg><span class="label">Email</span></a></li>
+        <li><a href="https://github.com/GANPerf"><svg class="icon icon--github" aria-hidden="true"><use href="#i-github"/></svg><span class="label">GitHub</span></a></li>
+        <li><a href="https://orcid.org/0009-0007-9508-3978"><svg class="icon icon--orcid" aria-hidden="true"><use href="#i-orcid"/></svg><span class="label">ORCID</span></a></li>
+      </ul>
     </div>
+  </aside>
+
+  <!-- ===================== Main content ===================== -->
+  <main class="page" id="content">
+
+    <section id="about-me">
+      <h1>😊 About Me</h1>
+      <p>
+        I am an Associate Lecturer (teaching–research balanced) at the School of Systems and Computing, University of New South Wales (UNSW), Australia.
+        Previously, I was a Research Fellow at the Australian Institute for Machine Learning (AIML), University of Adelaide, working with A/Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/">Lingqiao Liu</a>.
+        I received my PhD in the Faculty of Engineering and Information Technology at the University of Technology Sydney (UTS),
+        and my M.S. in Computer Science from the University of Science and Technology of China (USTC).
+      </p>
+    </section>
+
+    <section id="news">
+      <h1>🔥 News</h1>
+      <div class="news-scroll" tabindex="0" aria-label="News list">
+        <ul>
+          <li><em>2026.11:</em> 🎉 Received the 2026 <b>SysCom Award for Teaching Excellence</b> and <b>SysCom Award for Research Publication Quality</b> at UNSW Canberra.</li>
+          <li><em>2026.10:</em> 🎉 Successfully completed the <b>Essentials of Supervision (EoS)</b> program at UNSW, a two-year professional development program in Higher Degree by Research (HDR) supervision.</li>
+          <li><em>2026.03:</em> 🎉 Our paper <a href="https://doi.org/10.1109/TIP.2026.3671661" target="_blank" rel="noopener">LearnMat</a> is published in <b>IEEE TIP</b>. Topic: Semantic-Aware Self-Supervised Learning.</li>
+          <li><em>2025.11:</em> 🎉 Our paper <a href="https://doi.org/10.1016/j.patcog.2025.111707" target="_blank" rel="noopener">CIT</a> is published in <b>Pattern Recognition</b>. Topic: Class-Incremental Semantic Segmentation.</li>
+          <li><em>2025:</em> 🎉 Our paper <a href="https://doi.org/10.1007/978-981-95-4213-0_9" target="_blank" rel="noopener">MetaLogic</a> appears at <b>ICFEM 2025</b>. Topic: Robustness Evaluation of Text-to-Image Models.</li>
+          <li><em>2025:</em> 🎉 Our paper <a href="https://doi.org/10.24963/ijcai.2025/601" target="_blank" rel="noopener">MSVIT</a> appears at <b>IJCAI 2025</b>. Topic: Efficient Spiking Vision Transformers.</li>
+          <li><em>2025.06:</em> 🎉 Our paper is published in <b>TMLR</b>. Topic: Rationale-Guided Source-Free Domain Adaptation.</li>
+          <li><em>2024.07:</em> Our work <a href="https://arxiv.org/abs/2407.04331" target="_blank" rel="noopener">MuseBarControl</a> is released on arXiv. Topic: Controllable Music Generation.</li>
+          <li><em>2024:</em> Our paper appears at <a href="https://doi.org/10.1109/CVPR52733.2024.00366" target="_blank" rel="noopener"><b>CVPR 2024</b></a>. Topic: Few-Shot Semantic Segmentation with Pre-trained Vision Transformers.</li>
+          <li><em>2023:</em> Our paper appears at <a href="https://doi.org/10.1109/CVPR52729.2023.01096" target="_blank" rel="noopener"><b>CVPR 2023</b></a>. Topic: Rationale-Guided Self-Supervised Learning.</li>
+          <li><em>2022.12:</em> Our paper is published in <a href="https://doi.org/10.1016/j.patcog.2022.108921" target="_blank" rel="noopener"><b>Pattern Recognition</b></a>. Topic: Privileged Multi-Task Learning.</li>
+          <li><em>2022:</em> Our paper appears at <a href="https://doi.org/10.1007/978-3-031-19806-9_26" target="_blank" rel="noopener"><b>ECCV 2022</b></a>. Topic: Fine-Grained Visual Recognition with Limited Data.</li>
+          <li><em>2021:</em> Our paper is published online in <a href="https://doi.org/10.1109/TMM.2021.3117709" target="_blank" rel="noopener"><b>IEEE TMM</b></a>. Topic: Semi-Supervised Adversarial Learning.</li>
+          <li><em>2021:</em> Our paper is published online in <a href="https://doi.org/10.1109/TMM.2021.3060955" target="_blank" rel="noopener"><b>IEEE TMM</b></a>. Topic: Variational Privileged Information.</li>
+          <li><em>2020.10:</em> Our paper <a href="https://doi.org/10.1145/3382494.3410677" target="_blank" rel="noopener">Perf-AL</a> appears at <b>ESEM 2020</b>. Topic: AI-Based Software Performance Prediction.</li>
+          <li><em>2020.09:</em> Our paper is published in <a href="https://doi.org/10.1016/j.neucom.2020.04.142" target="_blank" rel="noopener"><b>Neurocomputing</b></a>. Topic: Learning with Privileged Information.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h1>🎖 Honours and Awards</h1>
+
+      <div class="award">
+        <p class="award__title">🏆 2026 — SysCom Award for Teaching Excellence</p>
+        <div class="award__body">
+          <p><i>School of Systems and Computing, UNSW Canberra, Australia</i></p>
+          <p>Awarded for achieving a myExperience broad agreement score above <b>90%</b> for Introduction to Programming (ZEIT1102) in Semester 1, 2026.</p>
+          <p><i>Awarded on 20 November 2026.</i> &nbsp;<a href="file/Teaching_Excellence_2026.pdf" target="_blank" rel="noopener noreferrer">[Certificate]</a></p>
+        </div>
+      </div>
+
+      <div class="award">
+        <p class="award__title">🏆 2026 — SysCom Award for Research Publication Quality</p>
+        <div class="award__body">
+          <p><i>School of Systems and Computing, UNSW Canberra, Australia</i></p>
+          <p>Awarded in recognition of high-quality research publications, meeting the School's Level A/B research publication quality criterion: at least two <b>SNIP Q1 journal articles</b> or at least one article in a <b>CiteScore top 1% journal</b> in 2026.</p>
+          <p><i>Awarded on 20 November 2026.</i> &nbsp;<a href="file/Research_Publication_Quality_2026.pdf" target="_blank" rel="noopener noreferrer">[Certificate]</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h1>🔬 Research Interests</h1>
+      <p>My research focuses on <b>building practical and reliable AI systems</b> that are trustworthy, efficient, and adaptive.
+        I develop machine learning methods that improve how AI systems <b>reason and align with human intentions</b>, enhance the <b>controllability and efficiency of foundation models</b>,
+        and enable models to <b>learn and generalise beyond large-scale supervision</b>. My research spans machine learning, generative AI, computer vision, and multimodal learning,
+        with a particular interest in reliable and data-efficient foundation models.</p>
+      <p>My current research program is organised around three interconnected themes:</p>
+      <ul class="theme-list">
+        <li><b>Learning to Reason and Align</b>.
+          I investigate how AI systems can reason more reliably and better align with human intentions. My work explores rationale-guided learning, counterfactual reasoning,
+          and robust multimodal learning to improve model generalisation, reliability, and alignment.</li>
+        <li><b>Efficient and Controllable Foundation Models</b>.
+          I develop methods to make foundation models more controllable and computationally efficient, particularly autoregressive and multimodal generative models.
+          My research explores counterfactual learning, fine-grained generation control, efficient adaptation, and accelerated inference.</li>
+        <li><b>Learning Beyond Data</b>.
+          I study how AI systems can learn and generalise effectively under limited supervision, scarce data, and changing environments.
+          This research includes low-supervision learning, domain adaptation, and robust representation learning.</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h1>📝 Selected Publications</h1>
+      <!--
+        How to add a paper: copy one <li class="pub"> block and edit it.
+        Badge: <span class="badge__label">VENUE</span><span class="badge__value">YEAR</span>.
+        Optional thumbnail: put an image in assets/img/pubs/ and use the
+        "paper-box" layout described in assets/img/pubs/README.md.
+      -->
+
+      <h2>Learning to Reason and Align</h2>
+      <ul class="pub-list">
+        <li class="pub">
+          <span class="badge"><span class="badge__label">CVPR</span><span class="badge__value">2023</span></span>
+          <a class="pub__title" href="https://arxiv.org/abs/2303.01669">Learning Common Rationale to Improve Self-Supervised Representation for Fine-Grained Visual Recognition Problems</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Anton van den Hengel, Lingqiao Liu*</span>
+          <span class="pub__venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2023.</em> <span class="pub__links"><a href="https://github.com/GANPerf/LCR">[code]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">TMLR</span><span class="badge__value">2025</span></span>
+          <a class="pub__title" href="https://openreview.net/forum?id=fywo0eRzAu">Seeing Beyond Labels: Source-Free Domain Adaptation via Hypothesis Consolidation of Prediction Rationale</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Yuhang Liu, Xiaofeng Cao, Qi Chen, Bowen Zhang, Ziqin Zhou, Anton van den Hengel, Lingqiao Liu*</span>
+          <span class="pub__venue"><em>Transactions on Machine Learning Research (<b>TMLR</b>), 2025.</em> <span class="pub__links"><a href="https://github.com/GANPerf/HCPR">[code]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">ECCV</span><span class="badge__value">2022</span></span>
+          <a class="pub__title" href="https://arxiv.org/abs/2208.00617">Improving Fine-Grained Visual Recognition in Low Data Regimes via Self-Boosting Attention Mechanism</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Baosheng Yu, Haiming Xu, Lingqiao Liu*</span>
+          <span class="pub__venue"><em>Proceedings of the European Conference on Computer Vision (<b>ECCV</b>), 2022.</em> <span class="pub__links"><a href="https://github.com/GANPerf/SAM">[code]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">CVPR</span><span class="badge__value">2024</span></span>
+          <a class="pub__title" href="https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_Unlocking_the_Potential_of_Pre-trained_Vision_Transformers_for_Few-Shot_Semantic_CVPR_2024_paper.html">Unlocking the Potential of Pre-trained Vision Transformers for Few-Shot Semantic Segmentation through Relationship Descriptors</a>
+          <span class="pub__authors">Ziqin Zhou, Haiming Xu, <span class="me">Yangyang Shu</span>, Lingqiao Liu*</span>
+          <span class="pub__venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2024.</em> <span class="pub__links"><a href="https://github.com/ZiqinZhou66/FewSegwithRD">[code]</a></span></span>
+        </li>
+      </ul>
+
+      <h2>Efficient and Controllable Foundation Models</h2>
+      <ul class="pub-list">
+        <li class="pub">
+          <span class="badge"><span class="badge__label">arXiv</span><span class="badge__value">2024</span></span>
+          <a class="pub__title" href="https://arxiv.org/abs/2407.04331">MuseBarControl: Enhancing Fine-Grained Control in Symbolic Music Generation through Pre-Training and Counterfactual Loss</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Haiming Xu, Ziqin Zhou, Anton van den Hengel, Lingqiao Liu*</span>
+          <span class="pub__venue"><em>arXiv:2402.01157, 2024.</em> <span class="pub__links"><a href="https://ganperf.github.io/musebarcontrol.github.io/musebarcontrol/">[Project]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">IJCAI</span><span class="badge__value">2025</span></span>
+          <a class="pub__title" href="https://arxiv.org/abs/2505.14719">MSVIT: Improving Spiking Vision Transformer Using Multi-scale Attention Fusion</a>
+          <span class="pub__authors">Wei Hua, Chenlin Zhou, Jibin Wu, Yansong Chua, <span class="me">Yangyang Shu*</span></span>
+          <span class="pub__venue"><em>In 34th International Joint Conference on Artificial Intelligence (<b>IJCAI</b>), 2025.</em> <span class="pub__links"><a href="https://github.com/Nanhu-AI-Lab/MSViT">[code]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">ICFEM</span><span class="badge__value">2025</span></span>
+          <a class="pub__title" href="https://arxiv.org/abs/2510.00796">MetaLogic: Robustness Evaluation of Text-to-Image Models via Logically Equivalent Prompts</a>
+          <span class="pub__authors">Yifan Shen, <span class="me">Yangyang Shu</span>, Hye-young Paik, Yulei Sui*</span>
+          <span class="pub__venue"><em>International Conference on Formal Engineering Methods (<b>ICFEM</b>) 2025.</em></span>
+        </li>
+      </ul>
+
+      <h2>Learning Beyond Data</h2>
+      <ul class="pub-list">
+        <li class="pub">
+          <span class="badge"><span class="badge__label">IEEE TMM</span><span class="badge__value">2021</span></span>
+          <a class="pub__title" href="https://ieeexplore.ieee.org/abstract/document/9563269">Semi-supervised Adversarial Learning for Attribute-Aware Photo Aesthetic Assessment</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Qian Li, Lingqiao Liu, Guandong Xu*</span>
+          <span class="pub__venue"><em>IEEE Transactions on Multimedia (<b>TMM</b>), 2021.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">Pattern Recognition</span><span class="badge__value">2022</span></span>
+          <a class="pub__title" href="https://www.sciencedirect.com/science/article/pii/S0031320322004022">Privileged Multi-Task Learning for Attribute-Aware Aesthetic Assessment</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Qian Li, Lingqiao Liu, Guandong Xu*</span>
+          <span class="pub__venue"><em><b>Pattern Recognition</b>, 2022.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">IEEE TMM</span><span class="badge__value">2021</span></span>
+          <a class="pub__title" href="https://ieeexplore.ieee.org/abstract/document/9360466">V-SVR+: Support Vector Regression with Variational Privileged Information</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Qian Li, Chang Xu, Shaowu Liu, Guandong Xu*</span>
+          <span class="pub__venue"><em>IEEE Transactions on Multimedia (<b>TMM</b>), 2021.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">ESEM</span><span class="badge__value">2020</span></span>
+          <a class="pub__title" href="https://dl.acm.org/doi/abs/10.1145/3382494.3410677">Perf-AL: Performance Prediction for Configurable Software through Adversarial Learning</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Yulei Sui, Hongyu Zhang, Guandong Xu*</span>
+          <span class="pub__venue"><em>Empirical Software Engineering and Measurement (<b>ESEM</b>), 2020.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">Neurocomputing</span><span class="badge__value">2020</span></span>
+          <a class="pub__title" href="https://www.sciencedirect.com/science/article/pii/S092523122030789X">Learning with Privileged Information for Photo Aesthetic Assessment</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Qian Li, Shaowu Liu, Guandong Xu*</span>
+          <span class="pub__venue"><em><b>Neurocomputing</b>, 2020.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">IEEE T-IP</span><span class="badge__value">2026</span></span>
+          <a class="pub__title" href="https://ieeexplore.ieee.org/abstract/document/11433510">LearnMat: Semantic-Aware Self-Supervision Fine-Grained Visual Recognition</a>
+          <span class="pub__authors">ShuaiHeng Li, Qing Cai, Fan Zhang, <span class="me">Yangyang Shu</span>, Guanbin Li, Junyu Dong, Lingqiao Liu, David Zhang</span>
+          <span class="pub__venue"><em>IEEE Transactions on Image Processing (<b>T-IP</b>), 2026.</em> <span class="pub__links"><a href="https://github.com/Heng-CHY/LearnMat">[code]</a></span></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">Pattern Recognition</span><span class="badge__value">2025</span></span>
+          <a class="pub__title" href="https://www.sciencedirect.com/science/article/pii/S003132032500367X">CIT: Rethinking class-incremental semantic segmentation with a Class Independent Transformation</a>
+          <span class="pub__authors">Jinchao Ge, Bowen Zhang, Akide Liu, Vu Minh Hieu Phan, Qi Chen, <span class="me">Yangyang Shu</span>, Yang Zhao*</span>
+          <span class="pub__venue"><em><b>Pattern Recognition</b>, 2025.</em></span>
+        </li>
+      </ul>
+
+      <h2>Affective Computing</h2>
+      <ul class="pub-list">
+        <li class="pub">
+          <span class="badge"><span class="badge__label">PRICAI</span><span class="badge__value">2019</span></span>
+          <a class="pub__title" href="https://link.springer.com/chapter/10.1007/978-3-030-29908-8_10">Emotion Recognition from Music Enhanced by Domain Knowledge</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Guandong Xu*</span>
+          <span class="pub__venue"><em>The 16th Pacific Rim International Conference on Artificial Intelligence (<b>PRICAI</b>), 2019.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">IEEE TAC</span><span class="badge__value">2019</span></span>
+          <a class="pub__title" href="https://ieeexplore.ieee.org/abstract/document/8697096">Video Affective Content Analysis by Exploring Domain Knowledge</a>
+          <span class="pub__authors">Shangfei Wang*, Can Wang, Tanfang Chen, Yaxin Wang, <span class="me">Yangyang Shu</span>, Qiang Ji</span>
+          <span class="pub__venue"><em>IEEE Transactions on Affective Computing (<b>TAC</b>), 2019.</em></span>
+        </li>
+        <li class="pub">
+          <span class="badge"><span class="badge__label">ICASSP</span><span class="badge__value">2017</span></span>
+          <a class="pub__title" href="https://ieeexplore.ieee.org/abstract/document/7952681">Emotion recognition through integrating EEG and peripheral signals</a>
+          <span class="pub__authors"><span class="me">Yangyang Shu</span>, Shangfei Wang*</span>
+          <span class="pub__venue"><em>International Conference on Acoustics, Speech, and Signal Processing (<b>ICASSP</b>), 2017.</em></span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="supervision">
+      <h1>🎓 Ph.D. Supervision</h1>
+      <ul>
+        <li>Yifan Shen (Co-supervised with <a href="https://www.unsw.edu.au/staff/yulei-sui">Prof. Yulei Sui</a> and <a href="https://www.unsw.edu.au/staff/helen-paik">Prof. Helen Paik.</a>), 2025-Current</li>
+        <li>Aisha Hail Kassem Mukred Alabsi (Co-supervised with <a href="https://www.unsw.edu.au/staff/heba-el-fiqi">Dr Heba El-Fiqi</a> and <a href="https://research.unsw.edu.au/people/professor-jiankun-hu">Prof Jiankun Hu.</a>), 2025-Current</li>
+        <li>Zhanzhongyu Gao (Co-supervised with <a href="https://www.unsw.edu.au/staff/huadong-mo">A/Prof. Huadong Mo.</a>), 2025-Current</li>
+      </ul>
+    </section>
+
+    <section id="teaching">
+      <h1>📚 Teaching</h1>
+
+      <h2>Teaching Philosophy</h2>
+      <p>My teaching philosophy is research-informed, student-centred, active, and inclusive, with an emphasis on connecting fundamental computer science concepts with practical applications.</p>
+
+      <h2>Teaching Achievements</h2>
+      <ul>
+        <li><b>2026 SysCom Award for Teaching Excellence</b>, UNSW Canberra.</li>
+        <li>Achieved a myExperience broad agreement score above <b>90%</b> for ZEIT1102 - Introduction to Programming, S1 2026.</li>
+        <li>Achieved <b>100%</b> myExperience broad agreement across all three teaching evaluation indicators for IT Project 2 (ZEIT3101, S2 2026), including overall teaching satisfaction, student participation, and helpful feedback.</li>
+      </ul>
+
+      <h2>Teaching Experience</h2>
+      <div class="table-wrap">
+        <table class="teaching-table">
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Semester</th>
+              <th scope="col">Teaching Responsibilities</th>
+              <th scope="col" class="score">Student Feedback<br>(Broad Agreement)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Course"><b>ZEIT1102</b><br>Introduction to Programming</td>
+              <td data-label="Semester">2025 S2, 2026 S1</td>
+              <td data-label="Teaching Responsibilities">Lectures, tutorials, laboratories, assessment and examination design</td>
+              <td data-label="Student Feedback (Broad Agreement)" class="score score--top"><b>100%</b></td>
+            </tr>
+            <tr>
+              <td data-label="Course"><b>ZEIT2103</b><br>Data Structures and Representation</td>
+              <td data-label="Semester">2025 S1, 2026 S1</td>
+              <td data-label="Teaching Responsibilities">Lectures, tutorials, laboratories, assignment and examination design</td>
+              <td data-label="Student Feedback (Broad Agreement)" class="score"><b>88%</b></td>
+            </tr>
+            <tr>
+              <td data-label="Course"><b>ZEIT3101</b><br>IT Project 2</td>
+              <td data-label="Semester">2025 S2, 2026 S2</td>
+              <td data-label="Teaching Responsibilities">Project supervision, student mentoring, assessment and feedback</td>
+              <td data-label="Student Feedback (Broad Agreement)" class="score score--top"><b>100%</b></td>
+            </tr>
+            <tr>
+              <td data-label="Course"><b>ZEIT2102</b><br>Computer Technology</td>
+              <td data-label="Semester">2025 S2</td>
+              <td data-label="Teaching Responsibilities">Teaching and learning support</td>
+              <td data-label="Student Feedback (Broad Agreement)" class="score"><b>82.6%</b></td>
+            </tr>
+            <tr>
+              <td data-label="Course"><b>ZEIT2111</b><br>Special Topic</td>
+              <td data-label="Semester">2025 S2</td>
+              <td data-label="Teaching Responsibilities">Teaching and learning support</td>
+              <td data-label="Student Feedback (Broad Agreement)" class="score score--na">&mdash;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><i>Student feedback is based on UNSW myExperience broad agreement scores. &mdash; indicates that data are not available.</i></p>
+
+      <h2>Professional Development</h2>
+      <ul>
+        <li>Foundations of University Learning and Teaching (FULT), UNSW - All four modules completed.</li>
+        <li>Associate Fellowship of the Higher Education Academy (AFHEA) - Working towards accreditation.</li>
+      </ul>
+    </section>
+
+    <section id="misc">
+      <h1>🎵 Miscellany</h1>
+      <p>Hobbies: <a href="https://www.bilibili.com/video/BV1Th411Z7YG">Erhu</a>, Piano, <a href="https://www.youtube.com/watch?app=desktop&amp;v=zbnMF_v8twI&amp;feature=youtu.be">Music</a>.</p>
+    </section>
+
+  </main>
 </div>
 
-<div style="margin-bottom: 20px;">
+<footer class="site-footer">
+  <p>Last Updated by Yangyang Shu: November 28, 2026</p>
+</footer>
 
-    <p style="margin-bottom: 5px;">
-        🏆 <b style="color: #527bbd;">
-            2026 — SysCom Award for Research Publication Quality
-        </b>
-    </p>
-
-    <div style="margin-left: 25px;">
-
-        <p style="margin: 5px 0;">
-            <i>School of Systems and Computing,
-            UNSW Canberra, Australia</i>
-        </p>
-
-        <p style="margin: 5px 0;">
-            Awarded in recognition of high-quality
-            research publications, meeting the School's
-            Level A/B research publication quality criterion:
-            at least two <b>SNIP Q1 journal articles</b>
-            or at least one article in a
-            <b>CiteScore top 1% journal</b> in 2026.
-        </p>
-
-        <p style="margin: 5px 0;">
-            <i>Awarded on 20 November 2026.</i>
-            &nbsp;
-            <a href="file/Research_Publication_Quality_2026.pdf"
-               target="_blank"
-               rel="noopener noreferrer">
-                [Certificate]
-            </a>
-        </p>
-
-    </div>
-</div>
-
-
-<h2>Research Interests</h2>
-</p>
-
-<p>My research focuses on <b>building practical and reliable AI systems</b> that are trustworthy, efficient, and adaptive. 
-	I develop machine learning methods that improve how AI systems <b>reason and align with human intentions</b>, enhance the <b>controllability and efficiency of foundation models</b>, 
-	and enable models to <b>learn and generalise beyond large-scale supervision</b>. My research spans machine learning, generative AI, computer vision, and multimodal learning,
-	with a particular interest in reliable and data-efficient foundation models. </p>
-	
-</p>
-
-<p>My current research program is organised around three interconnected themes:
-
-</p>
-	
-<b>Learning to Reason and Align </b>. 
-I investigate how AI systems can reason more reliably and better align with human intentions. My work explores rationale-guided learning, counterfactual reasoning, 
-	and robust multimodal learning to improve model generalisation, reliability, and alignment.
-
-</p>
-	
-<b>Efficient and Controllable Foundation Models </b>.
-I develop methods to make foundation models more controllable and computationally efficient, particularly autoregressive and multimodal generative models. 
-	My research explores counterfactual learning, fine-grained generation control, efficient adaptation, and accelerated inference.</p>
-
-<b>Learning Beyond Data </b>.
-I study how AI systems can learn and generalise effectively under limited supervision, scarce data, and changing environments. 
-	This research includes low-supervision learning, domain adaptation, and robust representation learning. </p>
-
-
-<h2>Selected Publications</h2>
-<p>
-<b>Learning to Reason and Align</b>.
-</p>
-	
-<ul>
-	<li>
-    <a href="https://arxiv.org/abs/2303.01669">Learning Common Rationale to Improve Self-Supervised Representation for Fine-Grained Visual Recognition Problems,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Anton van den Hengel, Lingqiao Liu*<br>
-    <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2023.</em> <a href="https://github.com/GANPerf/LCR">[code]</a> <br>
-  </li>
-
-	 <li>
-    <a href="https://openreview.net/forum?id=fywo0eRzAu">Seeing Beyond Labels: Source-Free Domain Adaptation via Hypothesis Consolidation of Prediction Rationale,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>,  Yuhang Liu, Xiaofeng Cao, Qi Chen, Bowen Zhang, Ziqin Zhou, Anton van den Hengel, Lingqiao Liu*<br>
-    <em>Transactions on Machine Learning Research (<b>TMLR</b>), 2025.</em><a href="https://github.com/GANPerf/HCPR">[code]</a> <br>
-  </li>
-
-	<li>
-    <a href="https://arxiv.org/abs/2208.00617">Improving Fine-Grained Visual Recognition in Low Data Regimes via Self-Boosting Attention Mechanism,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Baosheng Yu, Haiming Xu, Lingqiao Liu*<br>
-    <em>Proceedings of the European Conference on Computer Vision (<b>ECCV</b>), 2022.</em> <a href="https://github.com/GANPerf/SAM">[code]</a> <br>
-  </li>
-
-	<li>
-    <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_Unlocking_the_Potential_of_Pre-trained_Vision_Transformers_for_Few-Shot_Semantic_CVPR_2024_paper.html">Unlocking the Potential of Pre-trained Vision Transformers for Few-Shot Semantic Segmentation through Relationship Descriptors,<br></a>
-    Ziqin Zhou, Haiming Xu, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Lingqiao Liu*<br>
-    <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2024. </em> <a href="https://github.com/ZiqinZhou66/FewSegwithRD">[code]</a> <br>  
-  </li>
-
-
-</ul>
-
-<b>Efficient and Controllable Foundation Models</b>.
-</p>
-	<ul>
-		 
-	<li>
-    <a href="https://arxiv.org/abs/2407.04331">MuseBarControl: Enhancing Fine-Grained Control in Symbolic Music Generation through Pre-Training and Counterfactual Loss,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>,  Haiming Xu, Ziqin Zhou, Anton van den Hengel, Lingqiao Liu*<br>
-    <em>arXiv:2402.01157, 2024.</em> <a href="https://ganperf.github.io/musebarcontrol.github.io/musebarcontrol/">[Project]</a> <br>
-  </li>
-
-		<li>
-    <a href="https://arxiv.org/abs/2505.14719">MSVIT: Improving Spiking Vision Transformer Using Multi-scale Attention Fusion,<br></a>
-    Wei Hua, Chenlin Zhou, Jibin Wu, Yansong Chua, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu*</b>
-</span> <br>
-    <em>In 34nd International Joint Conference on Artificial Intelligence (<b>IJCAI</b>), 2025. </em> <a href="https://github.com/Nanhu-AI-Lab/MSViT">[code]</a> <br>  
-  </li>
-
-		<li>
-    <a href="https://arxiv.org/abs/2510.00796">MetaLogic: Robustness Evaluation of Text-to-Image Models via Logically Equivalent Prompts,<br></a>
-    Yifan Shen, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>,  Hye-young Paik, Yulei Sui*<br>
-    <em>International Conference on Formal Engineering Methods (<b>ICFEM</b>) 2025. </em> <br>
-  </li>
-	
-</ul>
-
-<b>Learning Beyond Data</b>.
-</p>
-
-<ul>
-	
-
-	<li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/9563269">Semi-supervised Adversarial Learning for Attribute-Aware Photo Aesthetic Assessment,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Qian Li, Lingqiao Liu, Guandong Xu*<br>
-    <em>IEEE Transactions on Multimedia (<b>TMM</b>), 2021. </em><br>
-  </li>
-
-	 <li>
-    <a href="https://www.sciencedirect.com/science/article/pii/S0031320322004022">Privileged Multi-Task Learning for Attribute-Aware Aesthetic Assessment,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Qian Li, Lingqiao Liu, Guandong Xu*<br>
-    <em><b>Pattern Recognition</b><em>, 2022. <br>
-  </li>
-	
-    <li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/9360466">V-SVR+: Support Vector Regression with Variational Privileged Information,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Qian Li, Chang Xu, Shaowu Liu, Guandong Xu*<br>
-    <em>IEEE Transactions on Multimedia (<b>TMM</b>), 2021. </em><br>
-  </li>
-	
-   <li>
-    <a href="https://dl.acm.org/doi/abs/10.1145/3382494.3410677">Perf-AL: Performance Prediction for Configurable Software through Adversarial Learning,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Yulei Sui, Hongyu Zhang, Guandong Xu*<br>
-    <em>Empirical Software Engineering and Measurement (<b>ESEM</b>), 2020. </em> <br>
-  </li>
-	  
-  <li>
-    <a href="https://www.sciencedirect.com/science/article/pii/S092523122030789X">Learning with Privileged Information for Photo Aesthetic Assessment,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Qian Li, Shaowu Liu, Guandong Xu*<br>
-    <em><b>Neurocomputing</b><em>, 2020. <br>
-  </li>
-
-  <li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/11433510">LearnMat: Semantic-Aware Self-Supervision Fine-Grained Visual Recognition,<br></a>
-    ShuaiHeng Li, Qing Cai, Fan Zhang, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Guanbin Li, Junyu Dong, Lingqiao Liu, David Zhang<br>
-    <em>IEEE Transactions on Image Processing (<b>T-IP</b>), 2026.</em><a href="https://github.com/Heng-CHY/LearnMat">[code]</a> <br>
-  </li>
-
-		  <li>
-    <a href="https://www.sciencedirect.com/science/article/pii/S003132032500367X">CIT: Rethinking class-incremental semantic segmentation with a Class Independent Transformation,<br></a>
-    Jinchao Ge, Bowen Zhang, Akide Liu, Vu Minh Hieu Phan, Qi Chen, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Yang Zhao*<br>
-    <em><b>Pattern Recognition</b><em>, 2025. <br>
-  </li>
-	
-</ul>
-
-	    
-<b>Affective Computing</b>.
-</p>
-<ul>
-  <li>
-    <a href="https://link.springer.com/chapter/10.1007/978-3-030-29908-8_10">Emotion Recognition from Music Enhanced by Domain Knowledge,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Guandong Xu*<br>
-    <em>The 16th Pacific Rim International Conference on Artificial Intelligence (<b>PRICAI</b>), 2019. </em> <br>
-  </li>
-  
-  <li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/8697096">Video Affective Content Analysis by Exploring Domain Knowledge,<br></a>
-    Shangfei Wang*, Can Wang, Tanfang Chen, Yaxin Wang, <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Qiang Ji<br>
-    <em>IEEE Transactions on Affective Computing (<b>TAC</b>), 2019. </em> <br>
-  </li>
-  
-  <li>
-    <a href="https://ieeexplore.ieee.org/abstract/document/7952681">Emotion recognition through integrating EEG and peripheral signals,<br></a>
-    <span style="background-color: orange; padding: 2px 4px; border-radius: 3px;">
-  <b>Yangyang Shu</b>
-</span>, Shangfei Wang*<br>
-    <em>International Conference on Acoustics, Speech, and Signal Processing (<b>ICASSP</b>), 2017. </em> <br>
-  </li>
-	
-</ul>
-	    
-
-		
-<h2>Ph.D. Supervision</h2>
-<ul>
-    <li>  Yifan Shen (Co-supervised with <a href="https://www.unsw.edu.au/staff/yulei-sui">Prof. Yulei Sui</a> and <a href="https://www.unsw.edu.au/staff/helen-paik">Prof. Helen Paik.</a>), 2025-Current	 <br></li>
-    <li> Aisha Hail Kassem Mukred Alabsi (Co-supervised with <a href="https://www.unsw.edu.au/staff/heba-el-fiqi"> Dr Heba El-Fiqi </a> and <a href="https://research.unsw.edu.au/people/professor-jiankun-hu">Prof Jiankun Hu.</a>), 2025-Current<br></li>
-	<li> Zhanzhongyu Gao (Co-supervised with <a href="https://www.unsw.edu.au/staff/huadong-mo">A/Prof. Huadong Mo.</a>), 2025-Current<br></li>
-  </ul>
-
-
-<h2>Teaching</h2>
-
-<h3>Teaching Philosophy</h3>
-
-<p>
-My teaching philosophy is research-informed,
-student-centred, active, and inclusive,
-with an emphasis on connecting fundamental
-computer science concepts with practical applications.
-</p>
-
-<h3>Teaching Achievements</h3>
-
-<ul>
-    <li>
-        <b>2026 SysCom Award for Teaching Excellence</b>,
-        UNSW Canberra.
-    </li>
-    <li>
-        Achieved a myExperience broad agreement
-        score above <b>90%</b> for ZEIT1102
-        - Introduction to Programming, S1 2026.
-    </li>
-	<li>
-		Achieved <b>100%</b> myExperience broad agreement
-		across all three teaching evaluation indicators
-		for IT Project 2 (ZEIT3101, S2 2026), including 
-		overall teaching satisfaction, student participation, and helpful feedback.
-	</li>
-</ul>
-
-<h3>Teaching Experience</h3>
-
-<table style="width:100%; border-collapse:collapse;
-              font-size:14px;">
-    <thead>
-        <tr style="background-color:#f0f3f7;
-                   text-align:left;">
-            <th style="padding:10px;">Course</th>
-            <th style="padding:10px;">Semester</th>
-            <th style="padding:10px;">
-                Teaching Responsibilities
-            </th>
-            <th style="padding:10px; text-align:center;">
-                Student Feedback<br>
-                (Broad Agreement)
-            </th>
-        </tr>
-    </thead>
-
-    <tbody>
-        <tr style="border-bottom:1px solid #ddd;">
-            <td style="padding:10px;">
-                <b>ZEIT1102</b><br>
-                Introduction to Programming
-            </td>
-            <td style="padding:10px;">
-                2025 S2, 2026 S1
-            </td>
-            <td style="padding:10px;">
-                Lectures, tutorials, laboratories,
-                assessment and examination design
-            </td>
-            <td style="padding:10px; text-align:center;
-                       color:#22863a;">
-                <b>100%</b>
-            </td>
-        </tr>
-
-        <tr style="border-bottom:1px solid #ddd;">
-            <td style="padding:10px;">
-                <b>ZEIT2103</b><br>
-                Data Structures and Representation
-            </td>
-            <td style="padding:10px;">
-                2025 S1, 2026 S1
-            </td>
-            <td style="padding:10px;">
-                Lectures, tutorials, laboratories,
-                assignment and examination design
-            </td>
-            <td style="padding:10px; text-align:center;">
-                <b>88%</b>
-            </td>
-        </tr>
-
-        <tr style="border-bottom:1px solid #ddd;">
-            <td style="padding:10px;">
-                <b>ZEIT3101</b><br>
-                IT Project 2
-            </td>
-            <td style="padding:10px;">
-                2025 S2, 2026 S2
-            </td>
-            <td style="padding:10px;">
-                Project supervision, student mentoring,
-                assessment and feedback
-            </td>
-            <td style="padding:10px; text-align:center;
-                       color:#22863a;">
-                <b>100%</b>
-            </td>
-        </tr>
-
-        <tr style="border-bottom:1px solid #ddd;">
-            <td style="padding:10px;">
-                <b>ZEIT2102</b><br>
-                Computer Technology
-            </td>
-            <td style="padding:10px;">
-                2025 S2
-            </td>
-            <td style="padding:10px;">
-                Teaching and learning support
-            </td>
-            <td style="padding:10px; text-align:center;">
-                <b>82.6%</b>
-            </td>
-        </tr>
-
-        <tr style="border-bottom:1px solid #ddd;">
-            <td style="padding:10px;">
-                <b>ZEIT2111</b><br>
-                Special Topic
-            </td>
-            <td style="padding:10px;">
-                2025 S2
-            </td>
-            <td style="padding:10px;">
-                Teaching and learning support
-            </td>
-            <td style="padding:10px; text-align:center;
-                       color:#999;">
-                &mdash;
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-<p style="font-size:12px; color:#666; margin-top:8px;">
-    <i>
-        Student feedback is based on UNSW myExperience
-        broad agreement scores.
-        &mdash; indicates that data are not available.
-    </i>
-</p>
-
-<h3>Professional Development</h3>
-
-<ul>
-    <li>
-        Foundations of University Learning and
-        Teaching (FULT), UNSW
-        - All four modules completed.
-    </li>
-    <li>
-        Associate Fellowship of the Higher
-        Education Academy (AFHEA)
-        - Working towards accreditation.
-    </li>
-</ul>
-
-
-
-	
-
-	</tbody>
-</table>
-
-<h2>Miscellany</h2>
-<p>Hobbies: <a href="https://www.bilibili.com/video/BV1Th411Z7YG">Erhu</a>, Piano, <a href="https://www.youtube.com/watch?app=desktop&v=zbnMF_v8twI&feature=youtu.be">Music</a>.<br>
-
-<p>Last Updated by Yangyang Shu: November 28, 2026</p>
-<div id="footer">
-	<div id="footer-text"></div>
-</div>
-</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
